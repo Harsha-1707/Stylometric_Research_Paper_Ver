@@ -1,0 +1,8 @@
+gradio
+nltk
+scikit-learn
+matplotlib
+numpy
+scipy
+pandas
+seaborn
